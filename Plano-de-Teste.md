@@ -2,14 +2,14 @@
 
 **Bell Investimentos**
 
-*versão 1.0*
+*versão 0.1*
 
 ## Histórico das alterações
 
    Data    | Versão |    Descrição   | Autor(a)
 -----------|--------|----------------|-----------------
 18/09/2023 |  0.0   | Release inicial | Mariana Megumi Yorinori
-21/11/2023 |  1.0   | Versão Final    | Mariana Megumi Yorinori
+21/11/2023 |  0.1   | Versão Final    | Mariana Megumi Yorinori
 
 
 ## 1 - Introdução
