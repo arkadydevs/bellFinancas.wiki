@@ -4,7 +4,7 @@
 
 *versão 0.1*
 
-## Histórico das alterações
+# Histórico das alterações
 
    Data    | Versão |    Descrição   | Autor(a)
 -----------|--------|----------------|-----------------
@@ -12,7 +12,7 @@
 21/11/2023 |  0.1   | Versão Final    | Mariana Megumi Yorinori
 
 
-## 1 - Introdução
+# 1 - Introdução
 
 Este documento tem como objetivo centralizar e descrever os processos para o desenvolvimento do site Bell Finanças; organizar as informações sobre o cronograma do projeto; apresentar as funcionalidades e requisitos a testar; em função de um gerenciamento mais transparente e coletivo, facilitando o acompanhamento da evolução dos testes.
 
@@ -26,7 +26,7 @@ Nesse documento, você encontrará:
 Apresentação ao programa: 
 Bell Finanças é um site construído em HTML, CSS e JavaScript. Um projeto de educação financeira, tendo como objetivo principal ser informativo, de forma amigável para iniciantes no ramo, sobre assuntos que dizem respeito ao meio de investimentos e finanças, possuindo como seu mascote e dono, Bell. 
 
-## 2 - Requisitos a Testar
+# 2 - Requisitos a Testar
 
 Seção dedicada aos casos de uso e requisitos não funcionais, sendo eles objetos dos testes ao longo do desenvolvimento.
 
@@ -124,4 +124,96 @@ Seção dedicada aos casos de uso e requisitos não funcionais, sendo eles objet
 #### 1.3 Manutenção
 - Atualizações e manutenções do site devem ser realizadas com impacto mínimo no tempo de atividade.
 - A documentação do código e do sistema deve ser mantida e estar acessível para a equipe de desenvolvimento.
+
+# 3 - Tipos de teste
+
+Para teste de design de interface, será utilizado como base as heurísticas de Nielsen.
+Aqui deve-se verificar se cada item se encaixa no projeto para certificação de qualidade e acessibilidade ao usuário.
+#### 1. Visibilidade do Status do Sistema:
+- Feedback instantâneos do que está acontecendo na tela.
+#### 2. Compatibilidade entre o sistema e o mundo real:
+- Utilização de conceitos familiares ao usuário para exibir a interface.
+#### 3. Controle e liberdade para o usuário:
+- Controle para o usuário fazer e desfazer ações.
+#### 4. Consistência e padronização:
+- Padronização de significados e interface para a familiarização do usuário com o 
+  programa.
+#### 5. Prevenção de erros:
+- Sinalizações e avisos de ações que possam impactar o progresso do usuário no uso 
+  do programa. 
+#### 6. Reconhecimento em vez de memorização:
+- Visibilidade de informações importantes para que o usuário tenha que decorar o 
+  mínimo de caminhos complicados o possível.
+#### 7. Eficiência e flexibilidade de uso:
+- Deve ser capaz de atender as necessidades de ambos usuários experientes e 
+  inexperientes, com informações detalhadas, porém, que possam ser aprimoradas. Como 
+  por exemplo: pelo uso de atalhos de teclado.
+#### 8. Estética e design minimalista
+- Utilização de diálogos e informações relevantes, ou seja, evitar o uso 
+  desnecessário de elementos visuais poluentes que possam confundir o usuário.
+#### 9. Ajude os usuários a reconhecerem, diagnosticarem e recuperarem-se de erros
+- Mensagens de erros em linguagem simples e que preferivelmente sugiram uma solução.
+#### 10. Ajuda e documentação
+- Inclusão de ferramentas de auxílio ao usuário.
+
+####
+<br/>
+<table>
+    <tr>
+        <th>
+            Diagrama de testes
+        </th>
+        <th colspan="4">
+            verificação de usabilidade do site
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Técnica:
+        </th>
+        <th colspan="2">
+            (x) manual
+        </th>
+        <th colspan="2">
+            (x) automática
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Estágio do teste
+        </th>
+        <th>
+            Integração ( )
+        </th>
+        <th>
+            Sistema ( )
+        </th>
+        <th>
+            Unidade ( )
+        </th>
+        <th>
+            Aceitação (x)
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Abordagem do teste
+        </th>
+        <th colspan="2">
+            Caixa branca (x)
+        </th>
+        <th colspan="2">
+            Caixa preta (x)
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Responsáveis
+        </th>
+        <th colspan="4">
+            Programadores e equipe de testes
+        </th>
+    </tr>
+</table>
+<br/>
 
